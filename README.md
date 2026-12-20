@@ -1,2 +1,7 @@
-# OIL-updates
-Signed Android APK releases and update metadata for OIL.
+# OIL
+
+Публичные релизы приложения OIL для Android.
+
+[Скачать актуальную версию](https://github.com/Ex-Zefir/OIL/releases/latest)
+
+Подписанные APK, контрольные суммы SHA-256 и метаданные обновлений. Калькулятор предназначен для проверочных расчётов и не аттестован для коммерческого учёта.
